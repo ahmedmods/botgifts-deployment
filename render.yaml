@@ -1,0 +1,15 @@
+services:
+  - type: worker
+    name: botgifts
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python botgifts.py"
+    envVars:
+      - key: TOKEN
+        sync: false
+      - key: OWNER_ID
+        sync: false
+      - key: CHANNEL_LINK
+        sync: false
+      - key: DEV_NAME
+        sync: false
